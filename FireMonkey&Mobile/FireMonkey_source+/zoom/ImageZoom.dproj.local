@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<ActiveMobileDevice>
+		<NoProfile Android="4da96a71" Android64="4da96a71"/>
+	</ActiveMobileDevice>  <Transactions>
+    <Transaction>2023-01-10 18:29:30.696,E:\팜스코_델파이교육\202209_Firemonkey_Mobile\FireMonkey_source+\ImageZoomU.fmx=C:\Users\Public\Documents\Embarcadero\Studio\22.0\Samples\Object Pascal\Mobile Snippets\InteractiveGestures\ImageZoom\ImageZoomU.fmx</Transaction>
+    <Transaction>2023-01-10 18:30:03.068,E:\팜스코_델파이교육\202209_Firemonkey_Mobile\FireMonkey_source+\ImageZoom.dproj=C:\Users\Public\Documents\Embarcadero\Studio\22.0\Samples\Object Pascal\Mobile Snippets\InteractiveGestures\ImageZoom\ImageZoom.dproj</Transaction>
+  </Transactions>
+</BorlandProject>

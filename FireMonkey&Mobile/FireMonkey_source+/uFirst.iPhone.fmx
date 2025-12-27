@@ -1,0 +1,21 @@
+inherited Form28_iPhone: TForm28_iPhone
+  ClientHeight = 460
+  ClientWidth = 320
+  DesignerMasterStyle = 0
+  inherited Layout1: TLayout
+    Size.Width = 320.000000000000000000
+    Size.Height = 460.000000000000000000
+    inherited Button1: TButton
+      Size.Width = 97.000000000000000000
+    end
+    inherited Button2: TButton
+      Size.Width = 259.000000000000000000
+    end
+    inherited Text1: TText
+      Size.Width = 235.000000000000000000
+    end
+    inherited Button3: TButton
+      Size.Width = 235.000000000000000000
+    end
+  end
+end

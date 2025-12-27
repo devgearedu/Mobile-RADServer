@@ -1,0 +1,110 @@
+object Form1: TForm1
+  Left = 0
+  Top = 0
+  Caption = 'Form3'
+  ClientHeight = 480
+  ClientWidth = 416
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  OnCreate = FormCreate
+  DesignerMasterStyle = 0
+  object BindNavigator1: TBindNavigator
+    Position.X = 14.000000000000000000
+    Position.Y = 401.000000000000000000
+    Size.Width = 394.000000000000000000
+    Size.Height = 25.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 2
+    DataSource = BindSourceDB1
+    xRadius = 4.000000000000000000
+    yRadius = 4.000000000000000000
+  end
+  object StringGrid1: TStringGrid
+    Anchors = [akLeft, akTop, akRight]
+    CanFocus = True
+    ClipChildren = True
+    Position.X = 14.000000000000000000
+    Position.Y = 168.000000000000000000
+    Size.Width = 394.000000000000000000
+    Size.Height = 193.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 4
+    RowCount = 0
+    Viewport.Width = 390.000000000000000000
+    Viewport.Height = 168.000000000000000000
+  end
+  object Memo1: TMemo
+    Touch.InteractiveGestures = [Pan, LongTap, DoubleTap]
+    DataDetectorTypes = []
+    Lines.Strings = (
+      'fddemo.sdb'#45716' ./assets/internal '#50640' '#48176#54252' '#54633#45768#45796'.'
+      ''
+      'Delphi 13('#50504#46300#47196#51060#46300' sdk35) '#44592#51456#51004#47196' api33 '#50640#49436#45716
+      'READ_MEDIA_IMAGES,'
+      'READ_MEDIA_VIDEO,'
+      
+        'READ_Media_AUDIO'#46321#51004#47196' '#48516#47532#46104#50612' '#51080#51648#47564' SQLITE_DB'#45716' '#51068#48152' '#54028#51068' '#51217#44540#51060#48064#47196' '#50545#51204#50857#54260#45908#47484' '#49324#50857#54616#47732' ' +
+        #44428#54620#51060' '#48520#54596#50836#54633#45768#45796'.'
+      ''
+      
+        'assets/internal'#51032' db'#45716' '#51068#44592#51204#50857' '#48373#49324#48376#51004#47196' '#49444#52824#46121#45768#45796', '#50545#50640#49436' '#45936#51060#53552#47484' '#49688#51221#54616#47140#47732' documents'#54260 +
+        #45908#50640' '#48373#49324#54980' '#51217#44540#54644#50556#54633#45768#45796'.'
+      ''
+      #49548#49828' '#54869#51064#54644#48372#49464#50836'. ')
+    Position.X = 16.000000000000000000
+    Position.Y = 16.000000000000000000
+    Size.Width = 385.000000000000000000
+    Size.Height = 137.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 12
+    Viewport.Width = 365.000000000000000000
+    Viewport.Height = 117.000000000000000000
+  end
+  object fdconnection1: TFDConnection
+    Params.Strings = (
+      
+        'Database=C:\Users\Public\Documents\Embarcadero\Studio\37.0\Sampl' +
+        'es\Data\fddemo.sdb'
+      'DriverID=SQLite')
+    LoginPrompt = False
+    BeforeConnect = fdconnection1BeforeConnect
+    Left = 62
+    Top = 355
+  end
+  object FDTable1: TFDTable
+    IndexFieldNames = 'CustomerID'
+    Connection = fdconnection1
+    ResourceOptions.AssignedValues = [rvEscapeExpand]
+    TableName = 'Customers'
+    Left = 54
+    Top = 424
+  end
+  object BindSourceDB1: TBindSourceDB
+    DataSet = FDTable1
+    ScopeMappings = <>
+    Left = 144
+    Top = 424
+  end
+  object BindingsList1: TBindingsList
+    Methods = <>
+    OutputConverters = <>
+    Left = 356
+    Top = 349
+    object LinkGridToDataSourceBindSourceDB1: TLinkGridToDataSource
+      Category = 'Quick Bindings'
+      DataSource = BindSourceDB1
+      GridControl = StringGrid1
+      Columns = <>
+    end
+  end
+  object FDPhysSQLiteDriverLink1: TFDPhysSQLiteDriverLink
+    Left = 152
+    Top = 355
+  end
+  object FDGUIxWaitCursor1: TFDGUIxWaitCursor
+    Provider = 'FMX'
+    Left = 264
+    Top = 355
+  end
+end

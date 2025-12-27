@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.931,=C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.908,=C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.444,=C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.495,=C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.839,=C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.356,C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Project1.dproj=D:\Lectures\MSA\EMSPackage\Client\BookClient.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.834,D:\Lectures\MSA\EMSPackage\Client\Unit1.pas=D:\Lectures\MSA\EMSPackage\Client\DataAccessModule.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.321,=D:\Lectures\MSA\EMSPackage\Client\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.452,C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Unit1.fmx=D:\Lectures\MSA\EMSPackage\Client\ClientForm.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.062,=C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.238,=C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.607,=C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.109,=C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.265,=C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.834,D:\Lectures\MSA\EMSPackage\Client\Unit1.dfm=D:\Lectures\MSA\EMSPackage\Client\DataAccessModule.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.370,=emsserverapi.dcp</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.022,=C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.684,=C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.452,C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Unit1.pas=D:\Lectures\MSA\EMSPackage\Client\ClientForm.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.639,=C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.010,=C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+  </Transactions>
+	<ActiveMobileDevice>
+		<P192.168.0.24 iOSSimulator="iPhone5"/>
+		<P192.168.1.59 iOSSimulator="iPhone5"/>
+	</ActiveMobileDevice>
+</BorlandProject>

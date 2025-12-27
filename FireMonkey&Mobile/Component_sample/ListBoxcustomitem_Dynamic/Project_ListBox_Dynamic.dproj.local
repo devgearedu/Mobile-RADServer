@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.446,D:\기술자료예제\FireMonley_ListBox_Dynamic\LiveApp.dproj=D:\기술자료예제\Project_ListBox_Dynamic.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.142,D:\기술자료예제\FireMonley_ListBox_Dynamic\LiveApp.dproj=D:\기술자료예제\FireMonley_ListBox_Dynamic\LiveApp.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.656,C:\Users\User5217\Downloads\Source\App-Classic\ListBoxNormal.pas=D:\기술자료예제\FireMonley_ListBox_Dynamic\ListBoxNormal.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.123,D:\기술자료예제\FireMonley_ListBox_Dynamic\Project_ListBox_Dynamic.dproj=D:\기술자료예제\ListBoxcustomitem_Dynamic\Project_ListBox_Dynamic.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.338,D:\기술자료예제\FireMonley_ListBox_Dynamic\ListBoxNormal.pas=D:\기술자료예제\ListBoxcustomitem_Dynamic\ListBoxNormal.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.364,D:\기술자료예제\Person.DataBase.pas=D:\기술자료예제\FireMonley_ListBox_Dynamic\Person.DataBase.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.188,D:\기술자료예제\FireMonley_ListBox_Dynamic\Person.DataBase.pas=</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.671,D:\기술자료예제\Project_ListBox_Dynamic.dproj=D:\기술자료예제\FireMonley_ListBox_Dynamic\Project_ListBox_Dynamic.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.338,D:\기술자료예제\FireMonley_ListBox_Dynamic\ListBoxNormal.fmx=D:\기술자료예제\ListBoxcustomitem_Dynamic\ListBoxNormal.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.203,C:\Users\User5217\Downloads\Source\FakeDB\Person.DataBase.pas=D:\기술자료예제\Person.DataBase.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.656,C:\Users\User5217\Downloads\Source\App-Classic\ListBoxNormal.fmx=D:\기술자료예제\FireMonley_ListBox_Dynamic\ListBoxNormal.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.347,C:\Users\User5217\Downloads\Source\App-Classic\LiveApp.dproj=D:\기술자료예제\FireMonley_ListBox_Dynamic\LiveApp.dproj</Transaction>
+  </Transactions>
+</BorlandProject>

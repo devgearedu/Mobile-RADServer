@@ -1,0 +1,146 @@
+object Form4: TForm4
+  Left = 0
+  Top = 0
+  Caption = 'Form4'
+  ClientHeight = 480
+  ClientWidth = 721
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [dkDesktop, dkiPhone, dkiPad]
+  DesignerMobile = False
+  DesignerWidth = 0
+  DesignerHeight = 0
+  DesignerDeviceName = ''
+  DesignerOrientation = 0
+  DesignerOSVersion = ''
+  object ScaledLayout1: TScaledLayout
+    Align = alCenter
+    Height = 273.000000000000000000
+    OriginalWidth = 425.000000000000000000
+    OriginalHeight = 273.000000000000000000
+    Scale.X = 0.500000000000000000
+    Scale.Y = 0.500000000000000000
+    Width = 425.000000000000000000
+    object Layout7: TLayout
+      Height = 177.000000000000000000
+      Position.X = 160.000000000000000000
+      Position.Y = 16.000000000000000000
+      RotationAngle = 90.000000000000000000
+      RotationCenter.Y = 1.000000000000000000
+      Width = 97.000000000000000000
+      object Button7: TButton
+        Align = alMostTop
+        Height = 22.000000000000000000
+        TabOrder = 0
+        Text = 'Button1'
+        Width = 97.000000000000000000
+      end
+      object Label7: TLabel
+        Align = alVertCenter
+        Height = 17.000000000000000000
+        Position.Y = 91.000000000000000000
+        Text = 'Label1'
+        Width = 97.000000000000000000
+      end
+    end
+    object Layout6: TLayout
+      Height = 177.000000000000000000
+      Position.X = 152.000000000000000000
+      Position.Y = -8.000000000000000000
+      RotationAngle = 60.000000000000000000
+      RotationCenter.Y = 1.000000000000000000
+      Width = 97.000000000000000000
+      object Button6: TButton
+        Align = alMostTop
+        Height = 22.000000000000000000
+        TabOrder = 0
+        Text = 'Button1'
+        Width = 97.000000000000000000
+      end
+      object Label6: TLabel
+        Align = alVertCenter
+        Height = 17.000000000000000000
+        Position.Y = 91.000000000000000000
+        Text = 'Label1'
+        Width = 97.000000000000000000
+      end
+    end
+    object Layout4: TLayout
+      Height = 177.000000000000000000
+      Position.X = 152.000000000000000000
+      Position.Y = 8.000000000000000000
+      RotationCenter.Y = 1.000000000000000000
+      Width = 97.000000000000000000
+      object Button4: TButton
+        Align = alMostTop
+        Height = 22.000000000000000000
+        TabOrder = 0
+        Text = 'Button1'
+        Width = 97.000000000000000000
+      end
+      object Label4: TLabel
+        Align = alVertCenter
+        Height = 17.000000000000000000
+        Position.Y = 91.000000000000000000
+        Text = 'Label1'
+        Width = 97.000000000000000000
+      end
+    end
+    object Layout2: TLayout
+      Height = 177.000000000000000000
+      Position.X = 176.000000000000000000
+      Position.Y = -16.000000000000000000
+      RotationAngle = -60.000000000000000000
+      RotationCenter.Y = 1.000000000000000000
+      Width = 97.000000000000000000
+      object Button2: TButton
+        Align = alMostTop
+        Height = 22.000000000000000000
+        TabOrder = 0
+        Text = 'Button1'
+        Width = 97.000000000000000000
+      end
+      object Label2: TLabel
+        Align = alVertCenter
+        Height = 17.000000000000000000
+        Position.Y = 91.000000000000000000
+        Text = 'Label1'
+        Width = 97.000000000000000000
+      end
+    end
+    object Layout1: TLayout
+      Height = 177.000000000000000000
+      Position.X = 160.000000000000000000
+      Position.Y = 16.000000000000000000
+      RotationAngle = -90.000000000000000000
+      RotationCenter.Y = 1.000000000000000000
+      Width = 97.000000000000000000
+      object Button1: TButton
+        Align = alMostTop
+        Height = 22.000000000000000000
+        TabOrder = 0
+        Text = 'Button1'
+        Width = 97.000000000000000000
+      end
+      object Label1: TLabel
+        Align = alVertCenter
+        Height = 17.000000000000000000
+        Position.Y = 91.000000000000000000
+        Text = 'Label1'
+        Width = 97.000000000000000000
+      end
+    end
+  end
+  object TrackBar1: TTrackBar
+    Align = alMostBottom
+    Frequency = 0.009999999776482582
+    Height = 19.000000000000000000
+    Max = 2.000000000000000000
+    Orientation = orHorizontal
+    Position.Y = 461.000000000000000000
+    TabOrder = 1
+    Value = 0.500000000000000000
+    Width = 721.000000000000000000
+    OnChange = TrackBar1Change
+  end
+end

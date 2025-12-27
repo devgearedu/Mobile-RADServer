@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.956,D:\Seminar\102Tokyo_DEMO\RESTAPI\Mobile\Unit1.pas=D:\Seminar\102Tokyo_DEMO\RESTAPI\Mobile\DataAccessModule.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.755,=D:\Seminar\102Tokyo_DEMO\RESTAPI\Mobile\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.956,D:\Seminar\102Tokyo_DEMO\RESTAPI\Mobile\Unit1.dfm=D:\Seminar\102Tokyo_DEMO\RESTAPI\Mobile\DataAccessModule.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.302,C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Unit1.fmx=D:\Seminar\102Tokyo_DEMO\RESTAPI\Mobile\MobileForm.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.901,C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Project1.dproj=D:\Seminar\102Tokyo_DEMO\RESTAPI\Mobile\RESTMobileDemo.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.613,D:\Seminar\102Tokyo_DEMO\RESTAPI\EndPointClient\MainForm.fmx=D:\Seminar\102Tokyo_DEMO\RESTAPI\EndPointClient\MobileForm.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.567,C:\Users\user\Downloads\RESTAPI_Client\MainForm.pas=E:\온라인교육\202010월_윈도우과정\분산처리\RadServer\RESTAPI_Client\MainForm.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.083,C:\Users\user\Downloads\RESTAPI_Client\EndPointClient.dproj=E:\온라인교육\202010월_윈도우과정\분산처리\RadServer\RESTAPI_Client\EndPointClient.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.613,D:\Seminar\102Tokyo_DEMO\RESTAPI\EndPointClient\MainForm.pas=D:\Seminar\102Tokyo_DEMO\RESTAPI\EndPointClient\MobileForm.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.319,D:\Seminar\102Tokyo_DEMO\RESTAPI\EndPointClient\EndPointClient.dproj=D:\Seminar\102Tokyo_DEMO\RESTAPI\EndPointClient\RESTMobileDemo.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.034,C:\Users\user\Downloads\RESTAPI_Client\DataAccessModule.pas=E:\온라인교육\202010월_윈도우과정\분산처리\RadServer\RESTAPI_Client\DataAccessModule.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.302,C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Unit1.pas=D:\Seminar\102Tokyo_DEMO\RESTAPI\Mobile\MobileForm.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.034,C:\Users\user\Downloads\RESTAPI_Client\DataAccessModule.dfm=E:\온라인교육\202010월_윈도우과정\분산처리\RadServer\RESTAPI_Client\DataAccessModule.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.567,C:\Users\user\Downloads\RESTAPI_Client\MainForm.fmx=E:\온라인교육\202010월_윈도우과정\분산처리\RadServer\RESTAPI_Client\MainForm.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.596,=C:\Users\hjfac_000\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+  </Transactions>
+	<ActiveMobileDevice>
+		<P192.168.0.23 iOSSimulator="iPhone5"/>
+		<P192.168.1.59 iOSSimulator="iPhone5"/>
+		<NoProfile iOSSimulator="iPhone5" Android="" Android64=""/>
+	</ActiveMobileDevice>
+</BorlandProject>

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.866,=E:\팜스코_델파이교육\분산처리\data_json\howto_jsonwrite_read.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.502,=C:\Users\user\Documents\Embarcadero\Studio\Projects\Unit42.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.602,=C:\Users\user\Documents\Embarcadero\Studio\Projects\Unit42.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.479,C:\Users\user\Documents\Embarcadero\Studio\Projects\Project39.dproj=E:\팜스코_델파이교육\분산처리\data_json\Project_json_readwrite.dproj</Transaction>
+  </Transactions>
+</BorlandProject>

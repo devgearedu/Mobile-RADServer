@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.394,=C:\Users\user\Documents\Embarcadero\Studio\Projects\Unit81.pas</Transaction>
+    <Transaction>2025-10-16 11:45:23.530,=C:\Users\user\Documents\Embarcadero\Studio\Projects\Unit81.pas</Transaction>
+    <Transaction>2025-10-16 11:45:38.305,=E:\202502_FIREMONKEY_MOBILE\Mobile\uSawonList.pas</Transaction>
+    <Transaction>2025-10-16 11:46:06.374,E:\202510_FireMonyKey_Mobile\Mobile\uSawonList.fmx=E:\202502_FIREMONKEY_MOBILE\Mobile\uSawonList.fmx</Transaction>
+    <Transaction>2025-10-16 11:46:06.374,E:\202510_FireMonyKey_Mobile\Mobile\uSawonList.pas=E:\202502_FIREMONKEY_MOBILE\Mobile\uSawonList.pas</Transaction>
+    <Transaction>2025-10-16 11:46:15.645,E:\202510_FireMonyKey_Mobile\Mobile\Project_sawonList.dproj=C:\Users\user\Documents\Embarcadero\Studio\Projects\Project74.dproj</Transaction>
+  </Transactions>  <ActiveMobileDevice>   <NoProfile Android="R59TC047GHT" Android64="R59TC047GHT"/>
+  </ActiveMobileDevice>
+</BorlandProject>

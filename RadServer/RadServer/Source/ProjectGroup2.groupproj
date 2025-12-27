@@ -1,0 +1,48 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{629EAF83-F53B-4334-B3A4-FFAC270CA757}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="BookPacakge.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="..\RESTAPI_Client\EndPointClient.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="BookPacakge">
+        <MSBuild Projects="BookPacakge.dproj"/>
+    </Target>
+    <Target Name="BookPacakge:Clean">
+        <MSBuild Projects="BookPacakge.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="BookPacakge:Make">
+        <MSBuild Projects="BookPacakge.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="EndPointClient">
+        <MSBuild Projects="..\RESTAPI_Client\EndPointClient.dproj"/>
+    </Target>
+    <Target Name="EndPointClient:Clean">
+        <MSBuild Projects="..\RESTAPI_Client\EndPointClient.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="EndPointClient:Make">
+        <MSBuild Projects="..\RESTAPI_Client\EndPointClient.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="BookPacakge;EndPointClient"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="BookPacakge:Clean;EndPointClient:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="BookPacakge:Make;EndPointClient:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>

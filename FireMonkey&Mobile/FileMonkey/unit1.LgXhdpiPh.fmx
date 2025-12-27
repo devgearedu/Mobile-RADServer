@@ -1,0 +1,12 @@
+inherited Form81_LgXhdpiPh: TForm81_LgXhdpiPh
+  ClientHeight = 695
+  ClientWidth = 450
+  DesignerMasterStyle = 3
+  inherited Layout1: TLayout
+    Size.Width = 450.000000000000000000
+    Size.Height = 695.000000000000000000
+    inherited Button1: TButton
+      Size.Width = 376.000000000000000000
+    end
+  end
+end

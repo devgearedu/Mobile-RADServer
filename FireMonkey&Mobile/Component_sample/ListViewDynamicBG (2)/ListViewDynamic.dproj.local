@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<ActiveMobileDevice>
+		<NoProfile iOSSimulator="iPhone5"/>
+	</ActiveMobileDevice>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.063,D:\기술자료예제\ListViewDynamicBG (2)\ListViewDynamic.dproj=D:\기술자료예제\ListViewDynamicBG (2)\ListViewDynamicBG.dproj</Transaction>
+  </Transactions>
+</BorlandProject>

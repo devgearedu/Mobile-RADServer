@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.271,C:\Users\Sever 32bits\Documents\RAD Studio\Projects\CubeMan3D-FMX\Main.fmx=C:\Users\Sever 32bits\Documents\RAD Studio\Projets\Unit1.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.020,C:\Users\Sever 32bits\Documents\RAD Studio\Projects\CubeMan3D-FMX\CubeMan3D.dproj=C:\Users\Sever 32bits\Documents\RAD Studio\Projets\Project1.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.541,C:\Users\Sever 32bits\Documents\RAD Studio\Projects\CubeMan3D-FMX\CubeMan3D.dproj=C:\Users\Sever 32bits\Documents\RAD Studio\Projects\CubeMan3D-FMX\CubeManFMX3D.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.577,D:\Mobile_Sample_DownLoad\CubeMan3D-FMX\CubeManFMX3D.dproj=D:\29702_cubeman3d_the_firemonkey_version\CubeMan3D-FMX\CubeManFMX3D.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.271,C:\Users\Sever 32bits\Documents\RAD Studio\Projects\CubeMan3D-FMX\Main.pas=C:\Users\Sever 32bits\Documents\RAD Studio\Projets\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.251,D:\Mobile_Sample_DownLoad\CubeMan3D-FMX\Main.fmx=D:\29702_cubeman3d_the_firemonkey_version\CubeMan3D-FMX\Main.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.251,D:\Mobile_Sample_DownLoad\CubeMan3D-FMX\Main.pas=D:\29702_cubeman3d_the_firemonkey_version\CubeMan3D-FMX\Main.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.508,=C:\Users\Sever 32bits\Documents\RAD Studio\Projets\Unit1.pas</Transaction>
+  </Transactions>
+	<MobileDevice>rsxe5_android</MobileDevice>
+	<BT_BuildType>AppStore</BT_BuildType>
+	<ActiveMobileDevice>
+		<Pmymac iOSSimulator="iPhone5"/>
+		<NoProfile iOSSimulator="iPhone5" Android="" Android64=""/>
+	</ActiveMobileDevice>
+</BorlandProject>

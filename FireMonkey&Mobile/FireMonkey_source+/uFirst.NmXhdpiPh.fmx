@@ -1,0 +1,21 @@
+inherited Form28_NmXhdpiPh: TForm28_NmXhdpiPh
+  ClientHeight = 615
+  ClientWidth = 400
+  DesignerMasterStyle = 0
+  inherited Layout1: TLayout
+    Size.Width = 400.000000000000000000
+    Size.Height = 615.000000000000000000
+    inherited Button1: TButton
+      Size.Width = 355.000000000000000000
+    end
+    inherited Button2: TButton
+      Size.Width = 339.000000000000000000
+    end
+    inherited Text1: TText
+      Size.Width = 315.000000000000000000
+    end
+    inherited Button3: TButton
+      Size.Width = 315.000000000000000000
+    end
+  end
+end

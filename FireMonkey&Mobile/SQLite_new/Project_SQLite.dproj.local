@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.370,C:\Users\김현우\Documents\Embarcadero\Studio\Projects\Unit3.fmx=D:\Mobile\Delphi\Lab\MobileLec2025\Project5\Unit1.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.558,=C:\Users\김현우\Documents\Embarcadero\Studio\Projects\Unit3.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.370,C:\Users\김현우\Documents\Embarcadero\Studio\Projects\Unit3.pas=D:\Mobile\Delphi\Lab\MobileLec2025\Project5\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.802,C:\Users\김현우\Documents\Embarcadero\Studio\Projects\Project5.dproj=D:\Mobile\Delphi\Lab\MobileLec2025\Project5\Project5.dproj</Transaction>
+    <Transaction>2025-10-16 20:51:35.766,E:\202510_FireMonyKey_Mobile\SQLite_new\Unit_SQLite.fmx=E:\202510_FireMonyKey_Mobile\Project5\Project5\Unit1.fmx</Transaction>
+    <Transaction>2025-10-16 20:51:35.766,E:\202510_FireMonyKey_Mobile\SQLite_new\Unit_SQLite.pas=E:\202510_FireMonyKey_Mobile\Project5\Project5\Unit1.pas</Transaction>
+    <Transaction>2025-10-16 20:52:04.660,E:\202510_FireMonyKey_Mobile\Project5\Project5\Project_SQLite.dproj=E:\202510_FireMonyKey_Mobile\Project5\Project5\Project5.dproj</Transaction>
+    <Transaction>2025-10-16 20:52:25.052,E:\202510_FireMonyKey_Mobile\SQLite_new\Project_SQLite.dproj=E:\202510_FireMonyKey_Mobile\Project5\Project5\Project_SQLite.dproj</Transaction>
+    <Transaction>2025-10-16 20:53:32.745,E:\202510_FireMonyKey_Mobile\SQLite_new\Project_SQLite.dproj=E:\202510_FireMonyKey_Mobile\SQLite_new\Project_SQLite.dproj</Transaction>
+  </Transactions>
+	<ActiveMobileDevice>
+		<NoProfile Android64="R59TC047GHT" Android="R59TC047GHT"/>
+	</ActiveMobileDevice>
+</BorlandProject>

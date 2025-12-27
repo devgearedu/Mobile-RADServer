@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.190,=D:\201612_FireMonkey_mobile\FireMonkey\Unit_ParentForm.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.220,C:\Users\Administrator\Documents\RAD Studio\Projects\Project4.dproj=C:\Users\Administrator\Documents\RAD Studio\Projects\FireMonkey_Mobile_education\FireMMonkey_education\Project_Form_Embedded.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.597,C:\Users\Administrator\Documents\RAD Studio\Projects\Unit8.fmx=C:\Users\Administrator\Documents\RAD Studio\Projects\FireMonkey_Mobile_education\FireMMonkey_education\Unit_EmbeddedForm.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.599,C:\Users\Administrator\Documents\RAD Studio\Projects\Unit7.fmx=C:\Users\Administrator\Documents\RAD Studio\Projects\FireMonkey_Mobile_education\FireMMonkey_education\Unit_ParentForm.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.564,=D:\201612_FireMonkey_mobile\FireMonkey\Unit_EmbeddedForm.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.135,D:\201908_Firemonkey&amp;Mobile\FireMonkey\Project_Form_Embedded.dproj=D:\201612_FireMonkey_mobile\FireMonkey\Project_Form_Embedded.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.529,=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit7.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.599,C:\Users\Administrator\Documents\RAD Studio\Projects\Unit7.pas=C:\Users\Administrator\Documents\RAD Studio\Projects\FireMonkey_Mobile_education\FireMMonkey_education\Unit_ParentForm.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.597,C:\Users\Administrator\Documents\RAD Studio\Projects\Unit8.pas=C:\Users\Administrator\Documents\RAD Studio\Projects\FireMonkey_Mobile_education\FireMMonkey_education\Unit_EmbeddedForm.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.093,=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit8.pas</Transaction>
+  </Transactions>
+</BorlandProject>

@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.197,C:\Work\WordLinesMobile\WordLines.MainForm.fmx=C:\Users\Roman\Documents\RAD Studio\Projects\Unit1.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.224,=C:\Work\WordLinesMobile\Libs\PrefsIniFile\CCR.PrefsIniFile.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.225,C:\Users\Roman\Documents\RAD Studio\Projects\Project1.dproj=C:\Users\Roman\Documents\RAD Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.808,=C:\Work\WordLinesMobile\Libs\PrefsIniFile\CCR.PrefsIniFile.Apple.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.589,=C:\Users\Roman\Documents\RAD Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.401,=C:\Work\WordLinesMobile\Profiling\AQtimeModule1.aqt</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.619,C:\Work\WordLinesMobile\Profiling\AQtimeModule1.aqt=</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.107,=C:\Users\Roman\Documents\RAD Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.266,C:\Work\WordLinesMobile\WordLines.SelectLanguage.pas=C:\Work\WordLinesMobile\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.152,=C:\Work\WordLinesMobile\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.547,C:\Work\WordLinesMobile\Unit1.pas=C:\Work\WordLinesMobile\WordLines.Moves.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.716,=C:\Work\WordLinesMobile\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.028,C:\Users\Roman\Documents\RAD Studio\Projects\WordLines.BoardController.pas=C:\Users\Roman\Documents\RAD Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.602,=C:\Users\Roman\Documents\RAD Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.140,=C:\Work\WordLinesMobile\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.688,=C:\Work\WordLinesMobile\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.792,=C:\Work\WordLinesMobile\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.458,=C:\Work\WordLinesMobile\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.412,=C:\Work\WordLinesMobile\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.042,C:\Work\WordLinesMobile\WordLines.REST.pas=</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.051,C:\Work\WordLinesMobile\dictionary.rc=</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.413,=C:\Work\WordLinesMobile\dictionary.rc</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.427,C:\Work\WordLinesMobile\Libs\PrefsIniFile\CCR.MacPrefsIniFile.pas=</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.757,C:\Work\WordLinesMobile\WordLines.Highscores.fmx=C:\Work\WordLinesMobile\Unit1.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.197,C:\Work\WordLinesMobile\WordLines.MainForm.pas=C:\Users\Roman\Documents\RAD Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.356,C:\Work\WordLinesMobile\WordLines.REST.dfm=C:\Work\WordLinesMobile\Unit1.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.245,C:\Work\WordLinesMobile\WordLines.BoardController.pas=C:\Users\Roman\Documents\RAD Studio\Projects\WordLines.BoardController.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.691,C:\Work\WordLinesMobile\WordLines.GameFlow.pas=C:\Work\WordLinesMobile\WordLines.Moves.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.802,C:\Work\WordLinesMobile\WordLines.Settings.pas=C:\Work\WordLinesMobile\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.760,=C:\Work\WordLinesMobile\Libs\PrefsIniFile\CCR.MacPrefsIniFile.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.275,C:\Work\WordLinesMobile\WordLines.Classes.pas=C:\Work\WordLinesMobile\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.266,C:\Work\WordLinesMobile\WordLines.SelectLanguage.fmx=C:\Work\WordLinesMobile\Unit1.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.356,C:\Work\WordLinesMobile\WordLines.REST.pas=C:\Work\WordLinesMobile\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.365,C:\Work\WordLinesMobile\WordLines.dproj=C:\Users\Roman\Documents\RAD Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.008,C:\Work\WordLinesMobile\WordLines.WordFinder.pas=C:\Work\WordLinesMobile\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.091,C:\Work\WordLinesMobile\WordLines.Dictionary.pas=C:\Users\Roman\Documents\RAD Studio\Projects\WordLines.Dictionary.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.757,C:\Work\WordLinesMobile\WordLines.Highscores.pas=C:\Work\WordLinesMobile\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.784,=C:\Work\WordLinesMobile\Libs\PrefsIniFile\CCR.PrefsIniFile.Android.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.498,C:\Users\Roman\Documents\RAD Studio\Projects\WordLines.Dictionary.pas=C:\Users\Roman\Documents\RAD Studio\Projects\Unit2.pas</Transaction>
+  </Transactions>
+	<MobileDevice>20080411</MobileDevice>
+	<BT_BuildType>AppStore</BT_BuildType>
+</BorlandProject>

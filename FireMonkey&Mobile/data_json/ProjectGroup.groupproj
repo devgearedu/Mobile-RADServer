@@ -1,0 +1,48 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{4AB8253C-DBB8-4D85-BC20-7D9FF1E75FC7}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="Project_json_readwrite.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Project_data_sjon.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="Project_json_readwrite">
+        <MSBuild Projects="Project_json_readwrite.dproj"/>
+    </Target>
+    <Target Name="Project_json_readwrite:Clean">
+        <MSBuild Projects="Project_json_readwrite.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Project_json_readwrite:Make">
+        <MSBuild Projects="Project_json_readwrite.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Project_data_sjon">
+        <MSBuild Projects="Project_data_sjon.dproj"/>
+    </Target>
+    <Target Name="Project_data_sjon:Clean">
+        <MSBuild Projects="Project_data_sjon.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Project_data_sjon:Make">
+        <MSBuild Projects="Project_data_sjon.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="Project_json_readwrite;Project_data_sjon"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="Project_json_readwrite:Clean;Project_data_sjon:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="Project_json_readwrite:Make;Project_data_sjon:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>

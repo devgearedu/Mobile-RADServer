@@ -1,0 +1,31 @@
+object EmbeddedForm: TEmbeddedForm
+  Left = 0
+  Top = 0
+  Caption = 'Form8'
+  ClientHeight = 342
+  ClientWidth = 435
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop, iPhone, iPad]
+  DesignerMasterStyle = 0
+  object Calendar1: TCalendar
+    Align = HorzCenter
+    Date = 41586.000000000000000000
+    Position.X = 126.000000000000000000
+    Size.Width = 182.000000000000000000
+    Size.Height = 309.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+  end
+  object Button1: TButton
+    Align = Bottom
+    Position.Y = 309.000000000000000000
+    Size.Width = 435.000000000000000000
+    Size.Height = 33.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 1
+    Text = 'Button1'
+    TextSettings.Trimming = None
+    OnClick = Button1Click
+  end
+end

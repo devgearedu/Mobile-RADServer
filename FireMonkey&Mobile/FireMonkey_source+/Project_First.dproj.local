@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.621,D:\201612_FireMonkey_mobile\FireMonkey\uFirst.pas=C:\Users\User5217\Documents\Embarcadero\Studio\Projects\Unit28.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.621,D:\201612_FireMonkey_mobile\FireMonkey\uFirst.fmx=C:\Users\User5217\Documents\Embarcadero\Studio\Projects\Unit28.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.899,=C:\Users\User5217\Documents\Embarcadero\Studio\Projects\Unit28.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.539,=C:\Users\User5217\Documents\Embarcadero\Studio\Projects\Unit28.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.196,D:\201612_FireMonkey_mobile\FireMonkey\Project_First.dproj=C:\Users\User5217\Documents\Embarcadero\Studio\Projects\Project27.dproj</Transaction>
+  </Transactions>
+	<ActiveMobileDevice>
+		<NoProfile iOSSimulator="iPhone5" Android="42f76f14bd3eaf8f"/>
+	</ActiveMobileDevice>
+</BorlandProject>

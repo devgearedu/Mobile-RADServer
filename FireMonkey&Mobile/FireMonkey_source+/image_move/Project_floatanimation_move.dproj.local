@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.124,=C:\Users\user\Documents\Embarcadero\Studio\Projects\Unit78.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.819,E:\팜스코_델파이교육\202209_Firemonkey_Mobile\FireMonkey_source+\Unit_timer_Move.pas=E:\팜스코_델파이교육\202209_Firemonkey_Mobile\FireMonkey_source+\Unit_Floatanimation_move.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.366,E:\팜스코_델파이교육\202209_Firemonkey_Mobile\FireMonkey_source+\Unit_timer_Move.pas=E:\팜스코_델파이교육\202209_Firemonkey_Mobile\FireMonkey_source+\Unit_pathanimation.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.025,E:\팜스코_델파이교육\202209_Firemonkey_Mobile\FireMonkey_source+\Project_pathanimation.dproj=C:\Users\user\Documents\Embarcadero\Studio\Projects\Project75.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.233,E:\팜스코_델파이교육\202209_Firemonkey_Mobile\FireMonkey_source+\Unit_pathanimation.fmx=C:\Users\user\Documents\Embarcadero\Studio\Projects\Unit78.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.819,E:\팜스코_델파이교육\202209_Firemonkey_Mobile\FireMonkey_source+\Unit_timer_Move.fmx=E:\팜스코_델파이교육\202209_Firemonkey_Mobile\FireMonkey_source+\Unit_Floatanimation_move.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.366,E:\팜스코_델파이교육\202209_Firemonkey_Mobile\FireMonkey_source+\Unit_timer_Move.fmx=E:\팜스코_델파이교육\202209_Firemonkey_Mobile\FireMonkey_source+\Unit_pathanimation.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.233,E:\팜스코_델파이교육\202209_Firemonkey_Mobile\FireMonkey_source+\Unit_pathanimation.pas=C:\Users\user\Documents\Embarcadero\Studio\Projects\Unit78.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.455,E:\팜스코_델파이교육\202209_Firemonkey_Mobile\FireMonkey_source+\Project_timer_move.dproj=E:\팜스코_델파이교육\202209_Firemonkey_Mobile\FireMonkey_source+\Project_pathanimation.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.397,E:\팜스코_델파이교육\202209_Firemonkey_Mobile\FireMonkey_source+\Project_timer_move.dproj=E:\팜스코_델파이교육\202209_Firemonkey_Mobile\FireMonkey_source+\Project_floatanimation_move.dproj</Transaction>
+  </Transactions>
+</BorlandProject>

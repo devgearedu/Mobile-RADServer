@@ -1,0 +1,37 @@
+{"Name" :"Taro","favorite food" :["apple" ,"chocolate" ]}
+
+var
+  stringWriter: TStringWriter;
+  jso nWriter: TJsonTextWriter;
+ begin
+  try
+    stringWriter := TStringWriter.Create;
+    jsonWriter :=  TJsonTextWriter.Create(stringWriter);
+    try
+
+     //TJsonFormatting.Indented outputs a JSON specified to the formatted
+        jsonWriter.Formatting := TJsonFormatting.Indented;
+
+        jsonWriter.WriteStartObject; 
+        jsonWriter.WritePropertyName('name' );
+        jsonWriter.WriteValue('Taro');
+        jsonWriter.WritePropertyName('Favorite food' );
+
+      //[
+       jsonWriter.WriteStartArray;
+       jsonWriter.WriteValue('apple' );
+       jsonWriter.WriteValue('chocolate' );
+      //]
+       jsonWriter.WriteEndArray;
+      //}
+       jsonWriter.WriteEndObject;  
+
+      Memo.Lines.Add(stringWriter.ToString);
+
+    finally
+
+      jsonWriter.Free;
+      stringWriter.Free;
+    end;
+ end;
+ 

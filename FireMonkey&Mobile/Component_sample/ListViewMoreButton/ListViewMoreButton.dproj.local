@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<ActiveMobileDevice>
+		<NoProfile iOSSimulator="iPhone5"/>
+	</ActiveMobileDevice>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.622,E:\FireMonkey&amp;Mobile\Component_sample\ListViewMoreButton\ListViewMoreButton.dproj=E:\기술자료예제\ListViewMoreButton.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.308,E:\FireMonkey&amp;Mobile\Component_sample\ListViewMoreButton\ListViewMoreButton.dproj=E:\FireMonkey&amp;Mobile\Component_sample\ListViewMoreButton\ListViewMoreButton.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.459,E:\FireMonkey&amp;Mobile\Component_sample\ListViewMoreButton\MainForm.pas=E:\기술자료예제\MainForm.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.459,E:\FireMonkey&amp;Mobile\Component_sample\ListViewMoreButton\MainForm.fmx=E:\기술자료예제\MainForm.fmx</Transaction>
+  </Transactions>
+</BorlandProject>

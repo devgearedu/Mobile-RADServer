@@ -1,0 +1,16 @@
+inherited Form81_XLgXhdpiTb: TForm81_XLgXhdpiTb
+  ClientHeight = 1255
+  ClientWidth = 800
+  DesignerMasterStyle = 3
+  inherited Layout1: TLayout
+    Size.Width = 800.000000000000000000
+    Size.Height = 1255.000000000000000000
+    inherited Button1: TButton
+      Size.Width = 153.000000000000000000
+    end
+    inherited Button2: TButton
+      Position.X = 224.000000000000000000
+      Position.Y = 32.000000000000000000
+    end
+  end
+end

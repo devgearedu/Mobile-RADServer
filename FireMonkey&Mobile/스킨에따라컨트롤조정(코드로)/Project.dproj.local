@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.808,=C:\Users\User5217\Documents\Embarcadero\Studio\Projects\Unit185.pas</Transaction>
+    <Transaction>2019-01-25 09:03:26.413,=C:\Users\User5217\Documents\Embarcadero\Studio\Projects\Unit185.pas</Transaction>
+    <Transaction>2019-01-25 09:03:40.695,=D:\1-1_버튼위치배열\1-1_버튼위치배열\Unit1.pas</Transaction>
+    <Transaction>2019-01-25 09:03:58.008,D:\1-1_버튼위치배열\1-1_버튼위치배열\Project185.dproj=C:\Users\User5217\Documents\Embarcadero\Studio\Projects\Project185.dproj</Transaction>
+    <Transaction>2019-01-25 09:06:42.448,D:\201612_FireMonkey_mobile\스킨에따라컨트롤조정(코드로)\Project.dproj=D:\1-1_버튼위치배열\1-1_버튼위치배열\Project185.dproj</Transaction>
+  </Transactions>  <ActiveMobileDevice>   <NoProfile iOSSimulator="iPhone5"/>
+  </ActiveMobileDevice>
+</BorlandProject>

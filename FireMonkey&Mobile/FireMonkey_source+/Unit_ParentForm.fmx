@@ -1,0 +1,19 @@
+object ParentForm: TParentForm
+  Left = 0
+  Top = 0
+  Caption = 'Form7'
+  ClientHeight = 418
+  ClientWidth = 517
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop, iPhone, iPad]
+  OnCreate = FormCreate
+  DesignerMasterStyle = 0
+  object Panel1: TPanel
+    Align = Client
+    Size.Width = 517.000000000000000000
+    Size.Height = 418.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+  end
+end

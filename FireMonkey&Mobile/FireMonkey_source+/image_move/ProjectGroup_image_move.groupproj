@@ -1,0 +1,60 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{65FCA953-386F-4B03-8DF1-BBA8A287969B}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="Project_floatanimation_move.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Project_timer_move.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Project_pathanimation.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="Project_floatanimation_move">
+        <MSBuild Projects="Project_floatanimation_move.dproj"/>
+    </Target>
+    <Target Name="Project_floatanimation_move:Clean">
+        <MSBuild Projects="Project_floatanimation_move.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Project_floatanimation_move:Make">
+        <MSBuild Projects="Project_floatanimation_move.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Project_timer_move">
+        <MSBuild Projects="Project_timer_move.dproj"/>
+    </Target>
+    <Target Name="Project_timer_move:Clean">
+        <MSBuild Projects="Project_timer_move.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Project_timer_move:Make">
+        <MSBuild Projects="Project_timer_move.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Project_pathanimation">
+        <MSBuild Projects="Project_pathanimation.dproj"/>
+    </Target>
+    <Target Name="Project_pathanimation:Clean">
+        <MSBuild Projects="Project_pathanimation.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Project_pathanimation:Make">
+        <MSBuild Projects="Project_pathanimation.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="Project_floatanimation_move;Project_timer_move;Project_pathanimation"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="Project_floatanimation_move:Clean;Project_timer_move:Clean;Project_pathanimation:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="Project_floatanimation_move:Make;Project_timer_move:Make;Project_pathanimation:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>

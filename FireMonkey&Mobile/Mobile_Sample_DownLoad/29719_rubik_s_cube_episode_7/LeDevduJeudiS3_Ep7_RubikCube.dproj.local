@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.538,=C:\Users\tlaborde\Documents\RAD Studio\Projets\Unit11.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.668,=C:\ledevdujeudis3\episode7\Rubik's Cube\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.977,=C:\ledevdujeudis3\episode7\Rubik's Cube\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.445,C:\ledevdujeudis3\episode7\Rubik's Cube\Unit1.pas=C:\ledevdujeudis3\episode7\Rubik's Cube\ULaunchWebbrowser.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.413,=C:\ledevdujeudis3\episode8\Rubik's Cube\UCommon.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.222,C:\ledevdujeudis3\episode8\Rubik's Cube\LeDevduJeudiS3_Ep8_RubikCube.dproj=C:\Users\tlaborde\Documents\RAD Studio\Projets\Project10.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.692,C:\ledevdujeudis3\episode8\Rubik's Cube\UMain.fmx=C:\Users\tlaborde\Documents\RAD Studio\Projets\Unit11.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.187,C:\ledevdujeudis3\episode7\Rubik's Cube\LeDevduJeudiS3_Ep7_RubikCube.dproj=C:\ledevdujeudis3\episode7\Rubik's Cube\LeDevduJeudiS3_Ep8_RubikCube.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.865,C:\ledevdujeudis3\episode7\Rubik's Cube\LeDevduJeudiS3_Ep7_RubikCube.dproj=C:\ledevdujeudis3\episode7\Rubik's Cube\LeDevduJeudiS3_Ep7_RubikCube.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.692,C:\ledevdujeudis3\episode8\Rubik's Cube\UMain.pas=C:\Users\tlaborde\Documents\RAD Studio\Projets\Unit11.pas</Transaction>
+  </Transactions>
+	<MobileDevice>192.168.0.22:5555</MobileDevice>
+	<BT_BuildType>AppStore</BT_BuildType>
+	<ActiveMobileDevice>
+		<Pmymac iOSSimulator="iPhone5"/>
+		<NoProfile iOSSimulator="iPhone5" Android="" Android64=""/>
+	</ActiveMobileDevice>
+</BorlandProject>

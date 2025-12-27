@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.695,=D:\1-1_버튼위치배열\1-1_버튼위치배열\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.413,=C:\Users\User5217\Documents\Embarcadero\Studio\Projects\Unit185.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.808,=C:\Users\User5217\Documents\Embarcadero\Studio\Projects\Unit185.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.448,D:\1-1_버튼위치배열\1-1_버튼위치배열\Project185.dproj=D:\201612_FireMonkey_mobile\스킨에따라컨트롤조정(코드로)\Project.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.455,D:\1-1_버튼위치배열\1-1_버튼위치배열\Unit1.fmx=D:\201612_FireMonkey_mobile\스킨에따라컨트롤조정(코드로)\Unit_skincontrol.fmx</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.399,D:\201612_FireMonkey_mobile\스킨에따라컨트롤조정(코드로)\Project.dproj=D:\201612_FireMonkey_mobile\스킨에따라컨트롤조정(코드로)\Project_SkinControl.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.008,C:\Users\User5217\Documents\Embarcadero\Studio\Projects\Project185.dproj=D:\1-1_버튼위치배열\1-1_버튼위치배열\Project185.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.455,D:\1-1_버튼위치배열\1-1_버튼위치배열\Unit1.pas=D:\201612_FireMonkey_mobile\스킨에따라컨트롤조정(코드로)\Unit_skincontrol.pas</Transaction>
+  </Transactions>
+	<ActiveMobileDevice>
+		<NoProfile iOSSimulator="iPhone5" Android="4da96a71" Android64="4da96a71"/>
+	</ActiveMobileDevice>
+</BorlandProject>
